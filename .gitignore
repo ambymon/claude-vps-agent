@@ -1,0 +1,9 @@
+# Never commit secrets or runtime state
+.env
+*.env
+token.json
+credentials.json
+*-runtime/
+__pycache__/
+*.pyc
+.DS_Store
